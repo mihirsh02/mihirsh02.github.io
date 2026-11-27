@@ -1,0 +1,267 @@
+{
+    "personal": {
+        "name": "Mihir Sharma",
+        "title": "Computer Science Engineer",
+        "email": "mihir.sharma@srmist.edu.in",
+        "bio": "I'm Mihir, a Computer Science Engineering student specializing in Cloud Computing at SRMIST Chennai. My passion lies in tackling challenges and developing innovative solutions using modern technologies like MERN stack, AWS, and Azure.\n\nWhen I'm not coding, you can find me working on research projects in anomaly detection, contributing to open-source projects, or exploring new cloud technologies and machine learning algorithms that can solve real-world problems.",
+        "avatar": "assets/images/avatar.avif",
+        "social": {
+            "github": "mihirsh02",
+            "linkedin": "mihirsh02",
+            "twitch": "mihir257_",
+            "reddit": "mihir257_"
+        }
+    },
+    "about": {
+        "education": [
+            {
+                "degree": "B.tech",
+                "field": "Computer Science and Engineering with Specialization in Cloud Computing",
+                "institution": "SRM Institute of Science and Technology, Kattankulathur",
+                "year": "Jun 2020 - May 2024",
+                "location": "Chennai, India",
+                "description": "Specialized in Cloud Computing with focus on modern web technologies, data structures, and distributed systems."
+            }
+        ],
+        "skills": {
+            "languages": [
+                "C",
+                "C++",
+                "Python",
+                "Go",
+                "SQL"
+            ],
+            "frameworks_tools": [
+                "MERN Stack",
+                "FastAPI",
+                "Docker",
+                "Kubernetes",
+                "Git",
+                "GitLab",
+                "Jenkins",
+                "Prometheus"
+            ],
+            "cloud_platforms": [
+                "AWS",
+                "Azure"
+            ],
+            "security": [
+                "Microsoft SIEM",
+                "Microsoft EDR",
+                "Jira"
+            ],
+            "data_visualization_bi": [
+                "Power BI",
+                "Tableau"
+            ],
+            "other": [
+                "Linux",
+                "REST APIs",
+                "CI/CD",
+                "Agile Development"
+            ]
+        },
+        "interests": [
+            {
+                "name": "Cloud Computing",
+                "icon": "cloud",
+                "description": "AWS and Azure cloud services specialist"
+            },
+            {
+                "name": "Machine Learning",
+                "icon": "cpu",
+                "description": "Deep learning and AI research"
+            },
+            {
+                "name": "Full Stack Development",
+                "icon": "code",
+                "description": "MERN stack and modern web technologies"
+            },
+            {
+                "name": "Research",
+                "icon": "search",
+                "description": "Anomaly detection and computer vision"
+            },
+            {
+                "name": "Gaming & Streaming",
+                "icon": "monitor",
+                "description": "Content creation and gaming enthusiast"
+            },
+            {
+                "name": "Innovation",
+                "icon": "zap",
+                "description": "Building solutions for real-world problems"
+            }
+        ]
+    },
+    "research": [
+        {
+            "id": 1,
+            "title": "Dynamic Behavior Analysis with LSTM-CNN for Anomaly Detection in Human Activities",
+            "description": "Advanced research in anomaly detection using deep learning techniques for surveillance and safety applications.",
+            "achievements": [
+                "Achieved 98.86% accuracy in detecting suspicious activities",
+                "Combined CNN and LSTM architectures for optimal performance",
+                "Focused on critical activities: fighting, running, gunshot, covering camera",
+                "Applied to surveillance, healthcare, and industrial safety domains"
+            ],
+            "technologies": [
+                "Python",
+                "TensorFlow",
+                "LSTM",
+                "CNN",
+                "Computer Vision",
+                "Deep Learning"
+            ],
+            "category": "ai-research",
+            "status": "completed",
+            "year": "2024",
+            "pdfUrl": "https://www.irjmets.com/uploadedfiles/paper//issue_5_may_2024/56148/final/fin_irjmets1715657525.pdf"
+        }
+    ],
+    "projects": [
+        {
+            "id": 4,
+            "title": "Ivo",
+            "description": "A Windows AI desktop companion that brings multi-provider chat, coding agents with workspace tools, scheduled tasks, and daily planning into one tray-based app. Built with C# and .NET 10 using WPF, it connects cloud and local models alongside AI command-line tools.",
+            "image": "assets/images/projects/ivo.png",
+            "technologies": [
+                "C#",
+                ".NET 10",
+                "WPF",
+                "Windows",
+                "AI Integrations",
+                "MCP"
+            ],
+            "category": "desktop",
+            "sourceUrl": "https://github.com/mihirsh02/ivo"
+        },
+        {
+            "id": 1,
+            "title": "UniDash | Infrastructure Monitoring Dashboard",
+            "description": "A self-hosted monitoring dashboard for managing servers and network devices. Signed Go agents publish Linux and Windows metrics, SNMP covers network devices, and Prometheus powers the React dashboard and FastAPI API.",
+            "image": "assets/images/projects/unidash.svg",
+            "technologies": [
+                "Go",
+                "Prometheus",
+                "FastAPI",
+                "React",
+                "PostgreSQL",
+                "Docker Compose",
+                "SNMP",
+                "Zoho Cliq",
+                "Alertmanager"
+            ],
+            "category": "cloud",
+            "sourceUrl": "https://github.com/mihirsh02/unidash"
+        },
+        {
+            "id": 2,
+            "title": "Health Repository | TCS",
+            "description": "A health repository web application for tracking patient journeys related to bone disorders, with machine-learning anomaly detection that reduced manual data processing by 40%.",
+            "image": "assets/images/projects/tcs.svg",
+            "technologies": [
+                "Python",
+                "Machine Learning",
+                "Anomaly Detection",
+                "Web Development"
+            ],
+            "category": "web",
+            "privateRepo": true
+        },
+        {
+            "id": 3,
+            "title": "Unicart | Full-Stack E-commerce",
+            "description": "A mobile-responsive MERN e-commerce platform with secure authentication and real-time campus product search.",
+            "image": "assets/images/projects/unicart.svg",
+            "technologies": [
+                "MongoDB",
+                "Express.js",
+                "React",
+                "Node.js",
+                "JavaScript"
+            ],
+            "category": "web",
+            "sourceUrl": "https://github.com/mihirsh02/unicart"
+        }
+    ],
+    "experience": [
+        {
+            "id": 1,
+            "company": "Crimson Interactive",
+            "position": "Developer / DevOps Intern",
+            "duration": "Sep 2026 - Nov 2026",
+            "location": "Mumbai, India",
+            "description": "Built and operated infrastructure monitoring, CI/CD, and developer-support systems.",
+            "achievements": [
+                "Built UniDash with Prometheus, FastAPI, React, Zoho Cliq alerts, and SNMP monitoring for 300 servers, reducing agent latency from 44 ms to 15 ms",
+                "Developed a Go host agent with signed self-updates and set up Jenkins CI/CD with 95% enforced test coverage",
+                "Deployed Trinka frontend and backend services on development servers; identified 11 production issues using SigNoz traces",
+                "Maintained ServiceLedger inventorying 178 containers across 17 AWS instances"
+            ],
+            "technologies": [
+                "Go",
+                "Prometheus",
+                "FastAPI",
+                "React",
+                "SNMP",
+                "Jenkins",
+                "AWS",
+                "SigNoz"
+            ]
+        },
+        {
+            "id": 2,
+            "company": "Crimson Interactive",
+            "position": "Desktop Support Engineer Intern",
+            "duration": "May 2026 - Aug 2026",
+            "location": "Mumbai, India",
+            "description": "Provided desktop support and contributed to the organization's email migration.",
+            "achievements": [
+                "Resolved 200+ support tickets with a 95% satisfaction rate",
+                "Contributed 30% of the Zoho Mail migration"
+            ],
+            "technologies": [
+                "Desktop Support",
+                "Zoho Mail"
+            ]
+        },
+        {
+            "id": 3,
+            "company": "Qveto",
+            "position": "Full Stack Developer Intern",
+            "duration": "Feb 2026 - Apr 2026",
+            "location": "Remote",
+            "description": "Engineered responsive MERN web applications and worked in an agile delivery cycle.",
+            "achievements": [
+                "Improved client delivery speed by 25%",
+                "Completed 100% of assigned sprints on time"
+            ],
+            "technologies": [
+                "MongoDB",
+                "Express.js",
+                "React",
+                "Node.js",
+                "JavaScript",
+                "Git"
+            ]
+        },
+        {
+            "id": 4,
+            "company": "Tata Consultancy Services",
+            "position": "Frontend Developer",
+            "duration": "In-house project",
+            "location": "Chennai, Tamil Nadu, India",
+            "description": "Built a Health Repository web application for tracking patient journeys related to bone disorders.",
+            "achievements": [
+                "Integrated machine-learning models for anomaly detection, reducing manual data processing by 40%"
+            ],
+            "technologies": [
+                "JavaScript",
+                "HTML5",
+                "CSS3",
+                "Machine Learning"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111b31"/>
+      <stop offset="1" stop-color="#080c17"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="24" fill="url(#background)"/>
+  <rect x="26" y="26" width="588" height="428" rx="18" stroke="#26364f"/>
+  <path d="M27 86h586" stroke="#26364f"/>
+  <circle cx="53" cy="56" r="7" fill="#ff5f56"/>
+  <circle cx="77" cy="56" r="7" fill="#ffbd2e"/>
+  <circle cx="101" cy="56" r="7" fill="#27c93f"/>
+  <rect x="46" y="111" width="143" height="316" rx="12" fill="#0d1426"/>
+  <rect x="67" y="135" width="91" height="10" rx="5" fill="#00d4ff" opacity=".8"/>
+  <rect x="67" y="167" width="73" height="8" rx="4" fill="#6a7892"/>
+  <rect x="67" y="195" width="82" height="8" rx="4" fill="#6a7892"/>
+  <rect x="67" y="223" width="65" height="8" rx="4" fill="#6a7892"/>
+  <rect x="67" y="251" width="79" height="8" rx="4" fill="#6a7892"/>
+  <rect x="67" y="389" width="101" height="18" rx="9" fill="#00d4ff" opacity=".16"/>
+  <rect x="212" y="111" width="180" height="100" rx="12" fill="#111b31" stroke="#26364f"/>
+  <rect x="230" y="130" width="83" height="8" rx="4" fill="#6a7892"/>
+  <text x="230" y="178" fill="#e7f2ff" font-family="Arial, sans-serif" font-size="30" font-weight="700">300</text>
+  <text x="295" y="178" fill="#00d4ff" font-family="Arial, sans-serif" font-size="13">SERVERS</text>
+  <rect x="408" y="111" width="180" height="100" rx="12" fill="#111b31" stroke="#26364f"/>
+  <rect x="426" y="130" width="97" height="8" rx="4" fill="#6a7892"/>
+  <text x="426" y="178" fill="#e7f2ff" font-family="Arial, sans-serif" font-size="30" font-weight="700">15 ms</text>
+  <text x="515" y="178" fill="#00d4ff" font-family="Arial, sans-serif" font-size="12">LATENCY</text>
+  <rect x="212" y="229" width="376" height="198" rx="12" fill="#111b31" stroke="#26364f"/>
+  <text x="232" y="258" fill="#d9e7fa" font-family="Arial, sans-serif" font-size="14" font-weight="600">Infrastructure health</text>
+  <path d="M232 389h336M232 349h336M232 309h336" stroke="#26364f" stroke-dasharray="4 7"/>
+  <path d="m235 369 45-28 43 12 50-52 48 21 43-34 47 15 54-45" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="565" cy="258" r="5" fill="#06ffa5"/>
+</svg>
