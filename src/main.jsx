@@ -107,55 +107,6 @@ function Header({ activeSection }) {
   );
 }
 
-function SectionIndicator({ activeSection, visible }) {
-  return (
-    <nav className={`section-transition-indicator${visible ? ' visible' : ''}`} aria-label="Section navigation">
-      {sections.filter(([, id]) => id !== 'research').map(([label, id]) => (
-        <a
-          key={id}
-          className={`section-dot${activeSection === id ? ' active' : ''}`}
-          data-section={label}
-          href={`#${id}`}
-          aria-label={`Navigate to ${label} section`}
-          aria-current={activeSection === id ? 'location' : undefined}
-        />
-      ))}
-    </nav>
-  );
-}
-
-function Typewriter() {
-  const titles = ['Computer Science Engineer', 'Cloud Computing Specialist', 'Full Stack Developer', 'Problem Solver'];
-  const [text, setText] = useState(titles[0]);
-
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
-    let titleIndex = 0;
-    let characterIndex = titles[0].length;
-    let deleting = true;
-    let pauseUntil = Date.now() + 1200;
-
-    const timer = window.setInterval(() => {
-      if (Date.now() < pauseUntil) return;
-      const current = titles[titleIndex];
-      characterIndex += deleting ? -1 : 1;
-      setText(current.slice(0, characterIndex));
-
-      if (characterIndex === 0) {
-        deleting = false;
-        titleIndex = (titleIndex + 1) % titles.length;
-      } else if (characterIndex === titles[titleIndex].length) {
-        deleting = true;
-        pauseUntil = Date.now() + 1400;
-      }
-    }, 75);
-
-    return () => window.clearInterval(timer);
-  }, []);
-
-  return <span className="hero__profession" aria-label={text}>{text}</span>;
-}
-
 function SnakeGame() {
   const width = 8;
   const height = 8;
