@@ -31,6 +31,14 @@ select {
   font-family: inherit;
 }
 
+.footer {
+  padding: 14px 0;
+}
+
+.footer__content {
+  padding: 0;
+}
+
 .nav__toggle {
   border: 0;
   padding: 8px;
