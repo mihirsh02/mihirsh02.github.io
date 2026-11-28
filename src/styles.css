@@ -63,7 +63,7 @@ select {
   background: linear-gradient(135deg, transparent 0%, rgba(22, 33, 62, 0.5) 100%);
 }
 
-.main:not(.page--home) > .section { padding-top: var(--section-padding); }
+.main:not(.page--home) > .section { padding-top: clamp(1.25rem, 2.5vw, 2rem); }
 .main:not(.page--home) > .section { background: transparent; }
 
 .main:not(.page--home) .section__title {
@@ -266,7 +266,7 @@ select {
 .project__actions { display: flex; flex-wrap: wrap; gap: var(--spacing-md); margin-top: var(--spacing-sm); }
 .project__repo-link--muted { color: var(--text-secondary); }
 
-.experience.section { padding-top: clamp(2rem, 4vw, 3rem); }
+.experience.section { padding-top: clamp(1.25rem, 2.5vw, 2rem); }
 .experience .container { max-width: 1080px; }
 .experience .section__title,
 .experience .section__subtitle { text-align: left; }
@@ -352,7 +352,7 @@ select {
 .contact.section {
   height: calc(100vh - 155px);
   min-height: 0;
-  padding: var(--section-padding) 0 0;
+  padding: clamp(1.25rem, 2.5vw, 2rem) 0 0;
   display: flex;
   align-items: flex-start;
   overflow: hidden;
@@ -934,7 +934,7 @@ select {
 .page--projects .projects.section {
   max-width: 1080px;
   margin: 0 auto;
-  padding: var(--section-padding) 0 24px;
+  padding: clamp(1.25rem, 2.5vw, 2rem) 0 24px;
   background: transparent;
 }
 
