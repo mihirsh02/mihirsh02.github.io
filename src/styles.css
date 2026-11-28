@@ -24,6 +24,13 @@ html {
   scrollbar-gutter: stable;
 }
 
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
 .nav__toggle {
   border: 0;
   padding: 8px;
@@ -73,7 +80,7 @@ html {
 .section__eyebrow {
   margin: 0 0 var(--spacing-md);
   color: var(--accent-cyan);
-  font-family: var(--font-mono);
+  font-family: var(--font-primary);
   font-size: 0.82rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -246,8 +253,8 @@ html {
   margin: 0 0 0.35rem;
 }
 
-.project__kicker { margin: 0 0 var(--spacing-sm); color: var(--accent-cyan); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; }
-.project__category { margin-top: 0.35rem; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.project__kicker { margin: 0 0 var(--spacing-sm); color: var(--accent-cyan); font-family: var(--font-primary); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; }
+.project__category { margin-top: 0.35rem; color: var(--text-secondary); font-family: var(--font-primary); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; }
 
 .project__description {
   line-height: 1.65;
@@ -271,7 +278,7 @@ html {
 .timeline-item:first-child { border-top-color: var(--border-color-light); }
 .timeline-year,
 .timeline-item:nth-child(odd) .timeline-year,
-.timeline-item:nth-child(even) .timeline-year { grid-column: 1; grid-row: 1; align-self: start; padding-top: 0.2rem; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.78rem; line-height: 1.5; text-align: left; }
+.timeline-item:nth-child(even) .timeline-year { grid-column: 1; grid-row: 1; align-self: start; padding-top: 0.2rem; color: var(--text-secondary); font-family: var(--font-primary); font-size: 0.78rem; line-height: 1.5; text-align: left; }
 .timeline-content,
 .timeline-item:nth-child(odd) .timeline-content,
 .timeline-item:nth-child(even) .timeline-content { grid-column: 2; grid-row: 1; width: auto; padding: 0; background: transparent; border: 0; box-shadow: none; }
@@ -377,7 +384,7 @@ html {
   gap: 0.6rem;
   margin-bottom: var(--spacing-md);
   color: var(--accent-cyan);
-  font-family: var(--font-mono);
+  font-family: var(--font-primary);
   font-size: 0.78rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -436,7 +443,7 @@ html {
 
 .research__footer-label {
   color: var(--accent-cyan);
-  font-family: var(--font-mono);
+  font-family: var(--font-primary);
   font-size: 0.75rem;
   text-transform: uppercase;
 }
